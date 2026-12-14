@@ -43,12 +43,8 @@ const CONFIG = {
             'Retail point-of-sale and inventory app for managing sales, stock, staff, and store activity from one mobile workflow.',
           imageUrl:
             'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://apps.apple.com/us/app/tillton-pos/id6765776148',
+          link: 'https://play.google.com/store/apps/details?id=com.flemton.tillton',
           storeLinks: [
-            {
-              label: 'App Store',
-              url: 'https://apps.apple.com/us/app/tillton-pos/id6765776148',
-            },
             {
               label: 'Google Play',
               url: 'https://play.google.com/store/apps/details?id=com.flemton.tillton',
@@ -61,11 +57,11 @@ const CONFIG = {
             'Offline mobile triage app based on the Ghana Standard Treatment Guidelines with on-device matching, treatment suggestions, and source references.',
           imageUrl:
             'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://apps.apple.com/us/app/stg-triage/id6760623593',
+          link: 'https://apps.apple.com/gh/app/stg-triage/id6760623593',
           storeLinks: [
             {
               label: 'App Store',
-              url: 'https://apps.apple.com/us/app/stg-triage/id6760623593',
+              url: 'https://apps.apple.com/gh/app/stg-triage/id6760623593',
             },
             {
               label: 'Google Play',
@@ -79,12 +75,8 @@ const CONFIG = {
             'Empowers nurses to ace the UK NMC Computer-Based Test (Adult Nursing) with realistic mock exams, adaptive quizzes, detailed analytics, and offline study tools.',
           imageUrl:
             'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://apps.apple.com/us/app/nmc-cbt-practice-pro/id6756345733',
+          link: 'https://play.google.com/store/apps/details?id=com.flemton.cbt_practice_pro',
           storeLinks: [
-            {
-              label: 'App Store',
-              url: 'https://apps.apple.com/us/app/nmc-cbt-practice-pro/id6756345733',
-            },
             {
               label: 'Google Play',
               url: 'https://play.google.com/store/apps/details?id=com.flemton.cbt_practice_pro',
@@ -113,13 +105,14 @@ const CONFIG = {
     },
   },
   seo: {
-    title: 'Portfolio of Newton (Alhassan Osman)',
-    description: 'Full-Stack & Mobile Developer',
-    imageURL: '',
+    title: 'Osman (Newton) Alhassan | Full-Stack & React Native Developer',
+    description:
+      'Full-stack and mobile developer: TypeScript, React, React Native/Expo, Node.js, Firebase, Python, PostgreSQL. Open to part-time remote work.',
+    imageURL: 'https://flemton.github.io/og-image.png',
   },
   social: {
     linkedin: 'newtongh',
-    twitter: 'newtonf',
+    twitter: 'newtonisaas',
     facebook: 'newtonghf',
     instagram: '',
     youtube: 'flemton',
@@ -128,7 +121,6 @@ const CONFIG = {
     medium: 'oalhassan847',
     stackoverflow: '17204311/newton',
     website: 'https://flemton.github.io/',
-    phone: '+233554374251',
     email: 'oalhassan847@gmail.com',
   },
   resume: {
@@ -151,6 +143,14 @@ const CONFIG = {
     'CSS',
   ],
   experiences: [
+    {
+      company: 'Flemton Tech',
+      position: 'Independent Software Developer (self-employed, remote)',
+      from: 'Apr 2024',
+      to: 'Present',
+      description:
+        'Building and shipping web and mobile apps (Tillton POS, STG Triage, NMC CBT Practice Pro, and Hormesis Elite) and client projects.',
+    },
     {
       company: 'Gallimore Software',
       position: 'Full-Stack Developer',
@@ -194,6 +194,12 @@ const CONFIG = {
     },
   ],
   educations: [
+    {
+      institution: 'University of East London (online via Unicaf)',
+      degree: 'MSc Computer Science',
+      from: 'Aug 2026',
+      to: 'Present (in progress)',
+    },
     {
       institution: 'University of Cape Coast',
       degree: 'Bachelor of Science in Computer Science',
@@ -273,7 +279,7 @@ const CONFIG = {
       '--rounded-btn': '3rem',
     },
   },
-  footer: `Made with ❤️ by Newton`,
+  footer: `Made with ❤️ by Osman (Newton) Alhassan`,
   enablePWA: true,
 };
 

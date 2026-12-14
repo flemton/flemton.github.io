@@ -150,9 +150,9 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
               {social?.twitter && (
                 <ListItem
                   icon={<SiTwitter />}
-                  title="Twitter:"
+                  title="X:"
                   value={social.twitter}
-                  link={`https://twitter.com/${social.twitter}`}
+                  link={`https://x.com/${social.twitter}`}
                 />
               )}
               {social?.mastodon && (

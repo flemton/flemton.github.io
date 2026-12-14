@@ -1,3 +1,4 @@
+import { GithubProject } from '../interfaces/github-project';
 import { LOCAL_STORAGE_KEY_NAME } from '../constants';
 import { DEFAULT_CUSTOM_THEME } from '../constants/default-custom-theme';
 import { DEFAULT_THEMES } from '../constants/default-themes';
@@ -215,4 +216,85 @@ export const getLanguageColor = (language: string): string => {
   } else {
     return 'gray';
   }
+};
+
+const MICROVERSE_EXERCISE_REPOS = new Set(
+  [
+    'hello-microverse',
+    'awesome-books',
+    'awesome-books-es6',
+    'awesome-books-prototype',
+    'awesome-books-es6-archive',
+    'capstone1',
+    'capstone2-prototype',
+    'final-capstone-backend',
+    'final-capstone-frontend',
+    'hello-react-front-end',
+    'hello-rails-back-end',
+    'hello-rails-react',
+    'hellorails',
+    'vet-clinic',
+    'vet-clinic-empty',
+    'clinic-database',
+    'morse-code-decoder',
+    'school-library',
+    'math-magicians',
+    'leaderboard',
+    'bookstore',
+    'todo-list',
+    'todo-list-react',
+    'todo-list-code-review',
+    'react-todo',
+    'jest',
+    'jest-practice',
+    'redux-toolkit-warmup',
+    'webpack-demo',
+    'try-gitflow',
+    'git_bisect_tests',
+    'tdd-ruby',
+    'micro_collab',
+    'bug-hunt-myportfolio',
+    'repo-exercise',
+    'recipeapp',
+    'budget_app',
+    'blogapp',
+    'ems',
+    'web-phonebook',
+    'currency-converter',
+    'zoom-auto-join',
+    'eodstocks',
+  ].map((name) => name.toLowerCase()),
+);
+
+/**
+ * Drops forks and Microverse coursework so the automatic project list
+ * stays on original work. The search query already asks GitHub to omit
+ * forks; this filter is the guarantee if a fork still comes back.
+ */
+export const selectGithubProjects = (
+  projects: GithubProject[],
+  limit: number,
+  excludedProjects: string[] = [],
+): GithubProject[] => {
+  const excludedNames = new Set(
+    excludedProjects
+      .map((project) => project.split('/').pop()?.toLowerCase() || '')
+      .filter(Boolean),
+  );
+
+  return projects
+    .filter((project) => {
+      if (project.fork) {
+        return false;
+      }
+
+      const name = project.name.toLowerCase();
+      if (excludedNames.has(name) || MICROVERSE_EXERCISE_REPOS.has(name)) {
+        return false;
+      }
+
+      const description = (project.description || '').toLowerCase();
+      return !description.includes('microverse');
+    })
+    .slice(0, limit);
 };

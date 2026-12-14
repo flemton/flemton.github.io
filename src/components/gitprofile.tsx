@@ -10,7 +10,12 @@ import {
 } from '../constants/errors';
 import { HelmetProvider } from 'react-helmet-async';
 import '../assets/index.css';
-import { getInitialTheme, getSanitizedConfig, setupHotjar } from '../utils';
+import {
+  getInitialTheme,
+  getSanitizedConfig,
+  selectGithubProjects,
+  setupHotjar,
+} from '../utils';
 import { SanitizedConfig } from '../interfaces/sanitized-config';
 import ErrorPage from './error-page';
 import HeadTagEditor from './head-tag-editor';
@@ -59,14 +64,18 @@ const GitProfile = ({ config }: { config: Config }) => {
             .join('');
 
         const query = `user:${sanitizedConfig.github.username}+fork:${!sanitizedConfig.projects.github.automatic.exclude.forks}${excludeRepo}`;
-        const url = `https://api.github.com/search/repositories?q=${query}&sort=${sanitizedConfig.projects.github.automatic.sortBy}&per_page=${sanitizedConfig.projects.github.automatic.limit}&type=Repositories`;
+        const url = `https://api.github.com/search/repositories?q=${query}&sort=${sanitizedConfig.projects.github.automatic.sortBy}&per_page=100&type=Repositories`;
 
         const repoResponse = await axios.get(url, {
           headers: { 'Content-Type': 'application/vnd.github.v3+json' },
         });
         const repoData = repoResponse.data;
 
-        return repoData.items;
+        return selectGithubProjects(
+          repoData.items || [],
+          sanitizedConfig.projects.github.automatic.limit,
+          sanitizedConfig.projects.github.automatic.exclude.projects,
+        );
       } else {
         if (sanitizedConfig.projects.github.manual.projects.length === 0) {
           return [];
@@ -107,7 +116,7 @@ const GitProfile = ({ config }: { config: Config }) => {
 
       setProfile({
         avatar: data.avatar_url,
-        name: data.name || ' ',
+        name: 'Osman (Newton) Alhassan',
         bio: data.bio || '',
         location: data.location || '',
         company: data.company || '',

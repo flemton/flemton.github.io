@@ -84,6 +84,11 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
               ? skeleton({ widthCls: 'w-48', heightCls: 'h-5' })
               : profile.bio}
           </div>
+          {!loading && profile && (
+            <div className="mt-2 text-base-content text-opacity-60 font-mono">
+              Open to part-time remote work
+            </div>
+          )}
         </div>
         {normalizedResumeUrl &&
           (loading ? (

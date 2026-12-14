@@ -16,71 +16,72 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 6641 >>
+<< /Length 6650 >>
 stream
 0.7 w
-BT /Helvetica-Bold 15.5 Tf 34.0 760.0 Td (Osman Alhassan) Tj ET
-BT /Helvetica-Bold 7.3 Tf 34.0 742.5 Td (RB250 Maple St, Tamale, Ghana | +233554374251 | oalhassan847@gmail.com | linkedin.com/in/newtongh | github.com/flemton) Tj ET
+BT /Helvetica-Bold 15.5 Tf 34.0 760.0 Td (Osman \(Newton\) Alhassan) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 742.5 Td (Remote, based in UK / Ghana | oalhassan847@gmail.com | linkedin.com/in/newtongh | github.com/flemton) Tj ET
 BT /Helvetica-Bold 8.8 Tf 34.0 730.0 Td (SUMMARY) Tj ET
 34.0 724.0 m 578.0 724.0 l S
-BT /Helvetica 7.2 Tf 34.0 717.0 Td (Full-Stack and Mobile Developer with 4+ years of experience building, shipping, and maintaining production web and mobile applications using React, React Native, Expo,) Tj ET
+BT /Helvetica 7.2 Tf 34.0 717.0 Td (Full-stack and mobile developer with 4+ years of experience building, shipping, and maintaining production web and mobile applications using React, React Native, Expo,) Tj ET
 BT /Helvetica 7.2 Tf 34.0 708.9 Td (Node.js, Express, Firebase, and Google Cloud Platform. Experienced in mobile app development, REST API development, Firebase authentication, serverless architecture,) Tj ET
-BT /Helvetica 7.2 Tf 34.0 700.8 Td (production support, performance optimization, cloud cost reduction, bug fixing, and feature delivery. Built applications used by real customers and supported systems) Tj ET
-BT /Helvetica 7.2 Tf 34.0 692.7 Td (handling more than 10,000 daily requests.) Tj ET
-BT /Helvetica-Bold 8.8 Tf 34.0 680.6 Td (SKILLS) Tj ET
-34.0 674.6 m 578.0 674.6 l S
-BT /Helvetica 7.2 Tf 34.0 667.6 Td (- Languages: JavaScript, TypeScript, Python, SQL) Tj ET
-BT /Helvetica 7.2 Tf 34.0 659.5 Td (- Frontend: React, React Native, Expo, HTML, CSS) Tj ET
-BT /Helvetica 7.2 Tf 34.0 651.4 Td (- Backend: Node.js, Express, REST APIs, Firebase, Flask) Tj ET
-BT /Helvetica 7.2 Tf 34.0 643.3 Td (- Cloud and DevOps: Google Cloud Platform, Firebase, Docker, Git, GitHub) Tj ET
-BT /Helvetica 7.2 Tf 34.0 635.2 Td (- Tools: VS Code, Swagger, Webpack) Tj ET
-BT /Helvetica-Bold 8.8 Tf 34.0 623.1 Td (EXPERIENCE) Tj ET
-34.0 617.1 m 578.0 617.1 l S
-BT /Helvetica-Bold 8.6 Tf 34.0 610.1 Td (Gallimore Software) Tj ET
-BT /Helvetica-Bold 7.3 Tf 34.0 598.4 Td (Full-Stack Developer | Remote | Oct 2022 - Apr 2024) Tj ET
-BT /Helvetica 7.2 Tf 34.0 587.4 Td (- Led development and production deployment of Hormesis Elite, a React Native mobile application serving paying users.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 579.3 Td (- Migrated backend architecture from .NET Core and SQL Server to Node.js, Firebase, and Google Cloud Platform, improving API response times by about 40 percent and) Tj ET
-BT /Helvetica 7.2 Tf 34.0 571.2 Td (  reducing cloud costs by more than 50 percent.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 563.1 Td (- Built secure authentication, real-time data features, and scalable serverless APIs using Firebase Authentication, Firestore, and cloud-based backend services.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 555.0 Td (- Fixed production bugs, shipped new product features, and supported a live mobile app with minimal downtime.) Tj ET
-BT /Helvetica-Bold 8.6 Tf 34.0 544.4 Td (Upwork) Tj ET
-BT /Helvetica-Bold 7.3 Tf 34.0 532.7 Td (Freelance Software Programmer | Remote | Jun 2021 - Oct 2022) Tj ET
-BT /Helvetica 7.2 Tf 34.0 521.7 Td (- Delivered full-stack and backend solutions for international clients using JavaScript, Python, Flask, and REST APIs.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 513.6 Td (- Built secure and scalable APIs handling more than 10,000 daily requests.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 505.5 Td (- Managed software features from development to deployment in agile client environments.) Tj ET
-BT /Helvetica-Bold 8.8 Tf 34.0 493.4 Td (PROJECTS) Tj ET
-34.0 487.4 m 578.0 487.4 l S
-BT /Helvetica-Bold 8.6 Tf 34.0 480.4 Td (Tillton POS) Tj ET
-BT /Helvetica 7.2 Tf 34.0 468.7 Td (Retail point-of-sale and inventory app for managing sales, stock, staff, and store activity from one mobile workflow.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 458.1 Td (- Built with React Native, Expo, Firebase Authentication, Firebase Realtime Database, and local device persistence.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 450.0 Td (- App Store: https://apps.apple.com/us/app/tillton-pos/id6765776148) Tj ET
-BT /Helvetica 7.2 Tf 34.0 441.9 Td (- Google Play: https://play.google.com/store/apps/details?id=com.flemton.tillton) Tj ET
-BT /Helvetica-Bold 8.6 Tf 34.0 431.3 Td (STG Triage) Tj ET
-BT /Helvetica 7.2 Tf 34.0 419.6 Td (Clinical decision-support mobile app for clinicians, doctors, and health workers in Ghana using the Ghana Standard Treatment Guidelines.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 409.0 Td (- Built as an offline-first React Native and Expo app for fast symptom-based triage and treatment guidance.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 400.9 Td (- App Store: https://apps.apple.com/us/app/stg-triage/id6760623593) Tj ET
-BT /Helvetica 7.2 Tf 34.0 392.8 Td (- Google Play: https://play.google.com/store/apps/details?id=com.flemton.stgtriage) Tj ET
-BT /Helvetica-Bold 8.6 Tf 34.0 382.2 Td (NMC CBT Practice Pro) Tj ET
-BT /Helvetica 7.2 Tf 34.0 370.5 Td (Empowers nurses to ace the UK NMC Computer-Based Test \(Adult Nursing\) with realistic mock exams, adaptive quizzes, detailed analytics, and offline study tools.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 359.9 Td (- Built with React Native and Firebase with realistic mocks, progress tracking, analytics, and offline study support.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 351.8 Td (- App Store: https://apps.apple.com/us/app/nmc-cbt-practice-pro/id6756345733) Tj ET
-BT /Helvetica 7.2 Tf 34.0 343.7 Td (- Google Play: https://play.google.com/store/apps/details?id=com.flemton.cbt_practice_pro) Tj ET
-BT /Helvetica-Bold 8.6 Tf 34.0 333.1 Td (Hormesis Elite) Tj ET
-BT /Helvetica 7.2 Tf 34.0 321.4 Td (Production mobile application for competitive paintball rankings and user engagement.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 310.8 Td (- Built with React Native, Expo, Firebase, and Google Cloud Platform.) Tj ET
-BT /Helvetica 7.2 Tf 34.0 302.7 Td (- App Store: https://apps.apple.com/gh/app/hormesis-elite/id6449320338) Tj ET
-BT /Helvetica 7.2 Tf 34.0 294.6 Td (- Google Play: https://play.google.com/store/apps/details?id=com.gallimore.hormesis_elite) Tj ET
-BT /Helvetica-Bold 8.8 Tf 34.0 282.5 Td (EDUCATION) Tj ET
-34.0 276.5 m 578.0 276.5 l S
-BT /Helvetica-Bold 8.6 Tf 34.0 269.5 Td (University of Cape Coast) Tj ET
-BT /Helvetica-Bold 7.3 Tf 34.0 257.8 Td (Bachelor of Science in Computer Science | Cape Coast, Ghana | Sep 2019 - Jun 2023) Tj ET
-BT /Helvetica-Bold 8.6 Tf 34.0 246.8 Td (Microverse) Tj ET
-BT /Helvetica-Bold 7.3 Tf 34.0 235.1 Td (Full-Stack Software Development Program | Remote | Nov 2022 - Dec 2023) Tj ET
-BT /Helvetica-Bold 8.8 Tf 34.0 222.6 Td (CERTIFICATIONS) Tj ET
-34.0 216.6 m 578.0 216.6 l S
-BT /Helvetica 7.2 Tf 34.0 209.6 Td (- Microverse Software Development Program) Tj ET
-BT /Helvetica 7.2 Tf 34.0 201.5 Td (- HarvardX: CS50's Introduction to Computer Science) Tj ET
-BT /Helvetica 7.2 Tf 34.0 193.4 Td (- Coursera: Introduction to Mobile Development) Tj ET
+BT /Helvetica 7.2 Tf 34.0 700.8 Td (production support, bug fixing, and feature delivery. Built applications used by real customers.) Tj ET
+BT /Helvetica-Bold 8.8 Tf 34.0 688.7 Td (SKILLS) Tj ET
+34.0 682.7 m 578.0 682.7 l S
+BT /Helvetica 7.2 Tf 34.0 675.7 Td (- Languages: TypeScript, JavaScript, Python, SQL) Tj ET
+BT /Helvetica 7.2 Tf 34.0 667.6 Td (- Frontend: React, React Native/Expo, HTML, CSS) Tj ET
+BT /Helvetica 7.2 Tf 34.0 659.5 Td (- Backend: Node.js, Express, REST APIs, Firebase, Flask, PostgreSQL, MySQL) Tj ET
+BT /Helvetica 7.2 Tf 34.0 651.4 Td (- Cloud and DevOps: Google Cloud, Firebase, Docker, Git, GitHub) Tj ET
+BT /Helvetica 7.2 Tf 34.0 643.3 Td (- Tools: VS Code, Swagger, Webpack) Tj ET
+BT /Helvetica-Bold 8.8 Tf 34.0 631.2 Td (EXPERIENCE) Tj ET
+34.0 625.2 m 578.0 625.2 l S
+BT /Helvetica-Bold 8.6 Tf 34.0 618.2 Td (Flemton Tech) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 606.5 Td (Independent Software Developer \(self-employed, remote\) | Apr 2024 - Present) Tj ET
+BT /Helvetica 7.2 Tf 34.0 595.5 Td (- Build and ship web and mobile applications, including Tillton POS, STG Triage, NMC CBT Practice Pro, and Hormesis Elite, and client projects.) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 584.9 Td (Gallimore Software) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 573.2 Td (Full-Stack Developer | Remote | Oct 2022 - Apr 2024) Tj ET
+BT /Helvetica 7.2 Tf 34.0 562.2 Td (- Led development and production deployment of Hormesis Elite, a React Native mobile application serving paying users.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 554.1 Td (- Migrated backend architecture from .NET Core and SQL Server to Node.js, Firebase, and Google Cloud Platform.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 546.0 Td (- Built secure authentication, real-time data features, and scalable serverless APIs using Firebase Authentication, Firestore, and cloud-based backend services.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 537.9 Td (- Fixed production bugs, shipped new product features, and supported a live mobile app with minimal downtime.) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 527.3 Td (Upwork) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 515.6 Td (Freelance Software Programmer | Remote | Jun 2021 - Oct 2022) Tj ET
+BT /Helvetica 7.2 Tf 34.0 504.6 Td (- Delivered full-stack and backend solutions for international clients using JavaScript, Python, Flask, and REST APIs.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 496.5 Td (- Built a Python API for GoQuant \(2021\).) Tj ET
+BT /Helvetica 7.2 Tf 34.0 488.4 Td (- Managed software features from development to deployment in agile client environments.) Tj ET
+BT /Helvetica-Bold 8.8 Tf 34.0 476.3 Td (PROJECTS) Tj ET
+34.0 470.3 m 578.0 470.3 l S
+BT /Helvetica-Bold 8.6 Tf 34.0 463.3 Td (Tillton POS) Tj ET
+BT /Helvetica 7.2 Tf 34.0 451.6 Td (Retail point-of-sale and inventory app for managing sales, stock, staff, and store activity from one mobile workflow.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 441.0 Td (- Built with React Native, Expo, Firebase Authentication, Firebase Realtime Database, and local device persistence.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 432.9 Td (- Google Play: https://play.google.com/store/apps/details?id=com.flemton.tillton) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 422.3 Td (STG Triage) Tj ET
+BT /Helvetica 7.2 Tf 34.0 410.6 Td (Clinical decision-support mobile app for clinicians, doctors, and health workers in Ghana using the Ghana Standard Treatment Guidelines.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 400.0 Td (- Built as an offline-first React Native and Expo app for fast symptom-based triage and treatment guidance.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 391.9 Td (- App Store: https://apps.apple.com/gh/app/stg-triage/id6760623593) Tj ET
+BT /Helvetica 7.2 Tf 34.0 383.8 Td (- Google Play: https://play.google.com/store/apps/details?id=com.flemton.stgtriage) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 373.2 Td (NMC CBT Practice Pro) Tj ET
+BT /Helvetica 7.2 Tf 34.0 361.5 Td (Empowers nurses to ace the UK NMC Computer-Based Test \(Adult Nursing\) with realistic mock exams, adaptive quizzes, detailed analytics, and offline study tools.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 350.9 Td (- Built with React Native and Firebase with realistic mocks, progress tracking, analytics, and offline study support.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 342.8 Td (- Google Play: https://play.google.com/store/apps/details?id=com.flemton.cbt_practice_pro) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 332.2 Td (Hormesis Elite) Tj ET
+BT /Helvetica 7.2 Tf 34.0 320.5 Td (Production mobile application for competitive paintball rankings and user engagement.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 309.9 Td (- Built with React Native, Expo, Firebase, and Google Cloud Platform.) Tj ET
+BT /Helvetica 7.2 Tf 34.0 301.8 Td (- App Store: https://apps.apple.com/gh/app/hormesis-elite/id6449320338) Tj ET
+BT /Helvetica 7.2 Tf 34.0 293.7 Td (- Google Play: https://play.google.com/store/apps/details?id=com.gallimore.hormesis_elite) Tj ET
+BT /Helvetica-Bold 8.8 Tf 34.0 281.6 Td (EDUCATION) Tj ET
+34.0 275.6 m 578.0 275.6 l S
+BT /Helvetica-Bold 8.6 Tf 34.0 268.6 Td (University of East London) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 256.9 Td (MSc Computer Science \(online via Unicaf\) | Aug 2026 - present \(in progress\)) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 245.9 Td (University of Cape Coast) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 234.2 Td (Bachelor of Science in Computer Science | Cape Coast, Ghana | 2019 - 2023) Tj ET
+BT /Helvetica-Bold 8.6 Tf 34.0 223.2 Td (Microverse) Tj ET
+BT /Helvetica-Bold 7.3 Tf 34.0 211.5 Td (Full-Stack Software Development Program | Remote | Nov 2022 - Dec 2023) Tj ET
+BT /Helvetica-Bold 8.8 Tf 34.0 199.0 Td (CERTIFICATIONS) Tj ET
+34.0 193.0 m 578.0 193.0 l S
+BT /Helvetica 7.2 Tf 34.0 186.0 Td (- Microverse Software Development Program) Tj ET
+BT /Helvetica 7.2 Tf 34.0 177.9 Td (- HarvardX: CS50's Introduction to Computer Science) Tj ET
+BT /Helvetica 7.2 Tf 34.0 169.8 Td (- Coursera: Introduction to Mobile Development) Tj ET
 endstream
 endobj
 xref
@@ -94,5 +95,5 @@ xref
 0000000421 00000 n 
 trailer << /Size 7 /Root 1 0 R >>
 startxref
-7114
+7123
 %%EOF
